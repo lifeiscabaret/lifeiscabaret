@@ -1,24 +1,24 @@
-### 이지현 · AI Engineer
+### Jihyun Lee · AI Engineer
 
-**아이디어에서 운영까지, 실제로 쓰이는 AI 에이전트를 만듭니다.**
+**I build AI agents that people actually use, from idea to production.**
 
-- **만들고** · 도구 호출 에이전트, RAG, 음성 에이전트를 직접 설계하고 배포합니다
-- **운영하고** · 기자들이 매일 쓰는 사내 AI 서비스와 외부 사용자가 쓰는 유료 데이터 챗봇을 맡고 있습니다
-- **검증합니다** · 점수를 믿기 전에 채점하는 AI와 정답 데이터부터 확인합니다
-- **현장의 기준으로** · 기자, 명리 전문가, 자영업 사장님처럼 개발자가 아닌 사람들의 기준을 규칙과 평가로 옮겨 왔습니다
+- **Build** · Tool-calling agents, RAG, and voice agents, designed and shipped end to end
+- **Operate** · Internal AI services reporters use every day, and a paid market-data chatbot for external users
+- **Verify** · Before trusting a score, I check the judge model and the ground-truth data first
+- **Field-first** · Turning the standards of non-developers (reporters, domain experts, shop owners) into rules and evals
 
-**→ [Portfolio · lifeiscabaret.github.io](https://lifeiscabaret.github.io)**
+**→ [Portfolio · lifeiscabaret.github.io](https://lifeiscabaret.github.io)** (Korean)
 
-#### Awards <sub>모두 팀 수상</sub>
+#### Awards <sub>all team awards</sub>
 
-| 시기 | 수상 |
+| When | Award |
 |---|---|
-| 2026.11 | 2026 뉴스빅데이터 해커톤 팩트체크 부문 우수상 · 한국언론진흥재단 이사장상 |
-| 2026.10 | 광고주가 뽑은 올해의 기획보도상 (KAA Awards 2026) |
-| 2026.10 | AWS Newsroom Jumpstart Finale 1등 |
-| 2026.07 | 청년취업사관학교 글로벌 빅테크 캠퍼스 MS 우수 프로젝트 |
-| 2026.05 | AWS Newsroom Jumpstart 2026 1등 |
-| 2025.11 | 이화 임팩트 창업 아카데미 경진대회 2등 |
+| 2026.11 | Excellence Award (Korea Press Foundation Chairman's Award), Fact-check track · 2026 News Big Data Hackathon |
+| 2026.10 | Advertisers' Choice Feature Reporting Award · KAA Awards 2026 |
+| 2026.10 | 1st place · AWS Newsroom Jumpstart Finale |
+| 2026.07 | Outstanding MS Project · Seoul Youth Job Academy, Global Big Tech Campus |
+| 2026.05 | 1st place · AWS Newsroom Jumpstart 2026 |
+| 2025.11 | 2nd place · Ewha Impact Startup Academy Competition |
 
 <sub>Agent · Tool Calling · RAG · LLM Evaluation · Amazon Bedrock · Azure OpenAI · LangGraph</sub>
 
