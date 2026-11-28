@@ -7,7 +7,7 @@
 - **Verify** · Before trusting a score, I check the judge model and the ground-truth data first
 - **Field-first** · Turning the standards of non-developers (reporters, domain experts, shop owners) into rules and evals
 
-**→ [Portfolio · lifeiscabaret.github.io](https://lifeiscabaret.github.io)** (Korean)
+**→ [Portfolio · lifeiscabaret.github.io](https://lifeiscabaret.github.io/en/)** (English · [한국어](https://lifeiscabaret.github.io/?lang=ko))
 
 #### Awards <sub>all team awards</sub>
 
