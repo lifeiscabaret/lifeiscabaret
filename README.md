@@ -9,10 +9,13 @@
 
 **→ [Portfolio · lifeiscabaret.github.io](https://lifeiscabaret.github.io/en/)** (English · [한국어](https://lifeiscabaret.github.io/?lang=ko))
 
+**Latest** · [Bill X-Ray](https://bx.sedaily.ai) ([repo](https://github.com/lifeiscabaret/bill-x-ray)), submitted to Kiroween 2026 (Frankenstein category)
+
 #### Awards <sub>all team awards</sub>
 
 | When | Award |
 |---|---|
+| 2026.12 | Innovation in Data Journalism of the Year · 9th Korea Data Journalism Awards |
 | 2026.11 | Excellence Award (Korea Press Foundation Chairman's Award), Fact-check track · 2026 News Big Data Hackathon |
 | 2026.10 | Advertisers' Choice Feature Reporting Award · KAA Awards 2026 |
 | 2026.10 | 1st place · AWS Newsroom Jumpstart Finale |
